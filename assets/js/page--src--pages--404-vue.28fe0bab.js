@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[2],{"7l0S":function(n,t,e){"use strict";e.r(t);var o={setup(){},mounted(){window.location="/"}},u=e("KHd+"),i=Object(u.a)(o,(function(){return(0,this._self._c)("Layout",[this._v("\n 404 - Redirecting\n")])}),[],!1,null,null,null);t.default=i.exports}}]);
